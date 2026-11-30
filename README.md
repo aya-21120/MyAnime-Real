@@ -1,3 +1,4 @@
+#آية محمد عوض عبدالقادر
 # Anime App 
 
 A Flutter application that allows users to explore upcoming anime, search for anime, create accounts, and manage personal favorite lists.
