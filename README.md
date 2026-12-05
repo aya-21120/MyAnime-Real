@@ -172,6 +172,23 @@ The following steps were used to resolve them:
 The release APK was generated successfully.
 
 ---
+### Internet Permission
+
+The INTERNET permission was missing from the main AndroidManifest.xml file.
+
+The Debug build worked because the Flutter debug manifest
+(android/app/src/debug/AndroidManifest.xml) already included
+the INTERNET permission.
+
+However, the main AndroidManifest.xml is used when building
+the Release version, so the permission must also be declared
+there to allow the release application to access the internet.
+
+The issue was fixed by adding:
+
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+```
 
 # Part B: Authentication and Favorites
 
